@@ -1,7 +1,4 @@
-using System;
-using _03EscolaApi.Escola.Domain.Entities;
-
-namespace Escola.Domain.Entities;
+namespace _03EscolaApi.Escola.Domain.Entities;
 
 public class Nota
 {
@@ -10,5 +7,5 @@ public class Nota
     public int ValorNota {get;set;}
     public bool Aprovado {get;set;}
 
-    public Matricula Matricula {get;set;}
+    public Matricula ?Matricula {get;set;}
 }

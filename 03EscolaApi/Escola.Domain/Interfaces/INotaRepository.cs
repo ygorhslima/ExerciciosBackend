@@ -1,7 +1,6 @@
-using System;
-using Escola.Domain.Entities;
+using _03EscolaApi.Escola.Domain.Entities;
 
-namespace Escola.Domain.Interfaces;
+namespace _03EscolaApi.Escola.Domain.Interfaces;
 
 public interface INotaRepository
 {

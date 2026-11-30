@@ -1,5 +1,3 @@
-using System;
-using Escola.Domain.Entities;
 
 namespace _03EscolaApi.Escola.Domain.Entities;
 
@@ -12,7 +10,7 @@ public class Matricula
     public DateTime DataExpiracao {get;set;}
 
     // A matricula terá acesso a lista de notas
-    public ICollection<Nota> Notas {get;set;}
-    public Usuario Usuario {get;set;}
-    public Turma Turma {get;set;}
+    public ICollection<Nota> ?Notas {get;set;}
+    public Usuario ?Usuario {get;set;}
+    public Turma ?Turma {get;set;}
 }

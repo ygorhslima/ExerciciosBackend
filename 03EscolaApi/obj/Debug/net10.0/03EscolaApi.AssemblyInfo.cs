@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("03EscolaApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac92fd1670450c3d410d89da916d28d41c218c79")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf65bbc74e9ff875c7d775b9b0d8e23b3db41e2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("03EscolaApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("03EscolaApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
