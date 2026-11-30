@@ -30,10 +30,12 @@ namespace _02BibliotecaLivros.Migrations
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
                     b.Property<string>("Nome")
-                        .HasColumnType("text");
+                        .HasMaxLength(200)
+                        .HasColumnType("character varying(200)");
 
                     b.Property<string>("Sobrenome")
-                        .HasColumnType("text");
+                        .HasMaxLength(200)
+                        .HasColumnType("character varying(200)");
 
                     b.HasKey("Id");
 
@@ -48,11 +50,12 @@ namespace _02BibliotecaLivros.Migrations
 
                     NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
 
-                    b.Property<int>("AutorId")
+                    b.Property<int?>("AutorId")
                         .HasColumnType("integer");
 
                     b.Property<string>("Titulo")
-                        .HasColumnType("text");
+                        .HasMaxLength(200)
+                        .HasColumnType("character varying(200)");
 
                     b.HasKey("Id");
 
@@ -65,9 +68,7 @@ namespace _02BibliotecaLivros.Migrations
                 {
                     b.HasOne("_02BibliotecaLivros.Models.AutorModel", "Autor")
                         .WithMany("Livros")
-                        .HasForeignKey("AutorId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("AutorId");
 
                     b.Navigation("Autor");
                 });

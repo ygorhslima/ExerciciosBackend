@@ -1,4 +1,5 @@
 using _02BibliotecaLivros.Data;
+using _02BibliotecaLivros.Interfaces;
 using _02BibliotecaLivros.Services;
 using Microsoft.EntityFrameworkCore;
 
@@ -7,6 +8,7 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 //AddScoped = serve para reaproveitar o mesmo objeto enquanto uma mesma operação (geralmente uma requisição HTTP) está acontecendo, e jogar esse objeto fora assim que ela termina.
 builder.Services.AddScoped<IAutorInterface, AutorService>();
+builder.Services.AddScoped<ILivroInterface, LivroService>();
 builder.Services.AddDbContext<AppDbContext>(options =>
 {
     // criando uma conexão com o banco de dados obtendo as informações que contém no connection string

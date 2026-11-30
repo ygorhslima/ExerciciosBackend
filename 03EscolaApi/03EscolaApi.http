@@ -1,0 +1,6 @@
+@_03EscolaApi_HostAddress = http://localhost:5239
+
+GET {{_03EscolaApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
