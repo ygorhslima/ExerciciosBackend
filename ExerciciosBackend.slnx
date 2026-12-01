@@ -2,5 +2,4 @@
   <Folder Name="/03EscolaApi/" />
   <Project Path="01ProjetoDBZ/01ProjetoDBZ.csproj" />
   <Project Path="02BibliotecaLivros/02BibliotecaLivros.csproj" />
-  <Project Path="03EscolaApi/03EscolaApi.csproj" />
 </Solution>
