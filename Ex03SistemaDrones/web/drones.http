@@ -3,16 +3,18 @@
 ### Cadastrar drones.
 POST {{endpoint}}/api/drone/cadastrar
 Content-Type: application/json
+{}
 
 ### Listar drones.
 GET {{endpoint}}/api/drone/listar_todos
 
 ### Buscar drone por código.
-GET {{endpoint}}/api/drone/listar_por_id
+GET {{endpoint}}/api/drone/listar_por_id/2
 
 ### Atualizar informações.
 PUT {{endpoint}}/api/drone/atualizar_informacoes/
 Content-Type: application/json
+{}
 
 ### Excluir drones.
 DELETE {{endpoint}}/api/drone/excluir_drone/
@@ -20,6 +22,7 @@ DELETE {{endpoint}}/api/drone/excluir_drone/
 ### Recarregar bateria.
 PUT {{endpoint}}/api/drone/recarregar_bateria_drone/
 Content-Type: application/json
+{}
 
 ### Identificar drones com bateria baixa.
 GET {{endpoint}}/api/drone/listar_drones_com_bateria_baixa/

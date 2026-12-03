@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("01ProjetoDBZ")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9790757b6ae4b68351f5a2fd1813d8fc2e8900e9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ab6eb68225a5b8198dae88aa0ea9cfea145349a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("01ProjetoDBZ")]
 [assembly: System.Reflection.AssemblyTitleAttribute("01ProjetoDBZ")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
